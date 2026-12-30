@@ -17,7 +17,7 @@ Hosted the page as a static website on Amazon S3, so there is no web server to m
 5. Tested the page using the S3 website endpoint.
 
 ## Result
-<!-- drag your website screenshot here -->
+<img width="800" alt="Beach wave conditions website" src="https://github.com/user-attachments/assets/9cc9f489-b89d-4a06-834b-1bc38c494a1d" />
 
 ## What I learned
 - S3 can host a static website without a server.
