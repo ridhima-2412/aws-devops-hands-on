@@ -19,10 +19,11 @@ Launched two EC2 instances in two different Availability Zones within the same r
 ## Result
 
 ### Instance 1
-<!-- paste first screenshot here -->
+<img width="1912" height="936" alt="Screenshot 2026-12-13 174627" src="https://github.com/user-attachments/assets/f83f5f55-cc83-4628-a03d-511efba8c0bf" />
 
 ### Instance 2
-<!-- paste second screenshot here -->
+<img width="1898" height="928" alt="Screenshot 2026-12-13 174804" src="https://github.com/user-attachments/assets/0d0ff23c-716e-4cd5-bd2d-991fa0added2" />
+
 
 ## What I learned
 - User data runs a script automatically when an instance first launches.
