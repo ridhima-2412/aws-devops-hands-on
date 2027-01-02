@@ -4,7 +4,7 @@
 **Tools:** Docker
 
 ## Problem
-A medical research center wanted to run applications in Docker containers, store and share images securely, and avoid managing the underlying infrastructure.
+A premier medical research center has decided to launch key applications bundled in Docker containers to improve portability and deployment efficiency. The center wants a solution to store, manage, and share their Docker images securely across research teams. They desire a fast, efficient container orchestration environment that can handle their services without the overhead of managing underlying infrastructure.
 
 ## Solution
 Stored the Docker image in Amazon ECR and ran it with Amazon ECS on AWS Fargate.
